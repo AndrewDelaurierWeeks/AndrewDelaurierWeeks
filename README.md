@@ -1,16 +1,14 @@
-## Hi there 👋
+### Andrew Delaurier Weeks
 
-<!--
-**AndrewDelaurierWeeks/AndrewDelaurierWeeks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build long-horizon software-engineering tasks for AI coding agents, with graders that are tested before they are
+trusted, and I wrote a standard for buying AI training data.
 
-Here are some ideas to get you started:
+- **[legacy-parity](https://github.com/AndrewDelaurierWeeks/long-horizon-swe-tasks)**: replace a legacy program
+  that can be run but not read, from a manual wrong in ten sentences. Frontier coding agents resolved it in 2 of
+  12 attempts. Every result on the page is recomputed from the archive on every push.
+- **[The Data Licensing Standard for AI (TDLS-AI) v0.1](https://datalicensingstandard.org)**: 12 requirements, a
+  25-question vendor questionnaire, a scoring sheet and a JSON Schema for buyers of AI training data, evaluation
+  data and RL environments. Sealed with RFC 3161 time-stamps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Personal work; no employer or client took part. andrew.weeks@owasp.org ·
+[LinkedIn](https://www.linkedin.com/in/andrewdelaurierweeks)
